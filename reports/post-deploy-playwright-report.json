@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-14T11:03:26.473Z",
+  "commitSha": "dda23e7b29adf5f8eb0ef0907d27fe672d5d5826",
+  "frontendUrl": "https://genapp-frontend-ziqswljzga-uc.a.run.app",
+  "backendUrl": "https://genapp-backend-ziqswljzga-uc.a.run.app",
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "skipped": 0,
+  "passRate": 100,
+  "failures": []
+}
