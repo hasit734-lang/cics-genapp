@@ -1,2 +1,11 @@
-base/src/.DS_Store
-base/.DS_Store
+# Java / Maven
+modernized/backend/target/
+*.jar
+*.class
+
+# Node / Frontend / Playwright
+node_modules/
+modernized/frontend/dist/
+tests/playwright/playwright-report/
+tests/playwright/test-results/
+.DS_Store
